@@ -14,14 +14,14 @@ x install sclient
 
 ## Code insight
 
-Total: **1,422** lines of code across **16** files in the top 5 languages.
+Total: **3,541** lines of code across **21** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,287 | 139 | 200 | 13 |
-| Sh | 125 | 10 | 17 | 1 |
+| Go | 3,312 | 422 | 535 | 16 |
+| Sh | 219 | 38 | 38 | 2 |
 | Bitbake | 10 | 0 | 0 | 1 |
-| Markdown | 0 | 101 | 51 | 1 |
+| Markdown | 0 | 178 | 71 | 2 |
 
 ## OpenSSF Scorecard
 
@@ -41,46 +41,102 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.5.1` (2025-09-17)
-- **Last commit**: 2026-11-23
-- **Assets in release**: 13
+- **Latest**: `v1.6.0` (2026-11-28)
+- **Last commit**: 2026-11-28
+- **Assets in release**: 69
 
 ## Popularity
 
-- **Stars**: 20 · **Forks**: 2 · **Open issues**: 4 · **Contributors**: 2
+- **Stars**: 20 · **Forks**: 3 · **Open issues**: 4 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 15 · **Open PRs**: 4 · **Closed issues**: 2 · **Open issues**: 2 · **Commits**: 56
+- **Releases**: 9 · **Merged PRs**: 18 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 64
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 13 | 4 | 0 | 1 | 24 |
-| last60d | 2026-09-29 | 0 | 13 | 4 | 0 | 1 | 24 |
-| 90d | 2026-08-30 | 0 | 13 | 4 | 0 | 1 | 24 |
-| last180d | 2026-06-01 | 0 | 13 | 4 | 0 | 1 | 24 |
-| 360d | 2025-12-03 | 0 | 13 | 4 | 0 | 1 | 24 |
-| last720d | 2024-12-08 | 1 | 14 | 4 | 0 | 1 | 26 |
+| 30d | 2026-10-30 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 4 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/therootcompany/sclient/releases/download/v1.5.1/checksums.txt) | 1.1 KiB | `other` |
-| [sclient_1.5.1_darwin_amd64v2.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_darwin_amd64v2.tar.xz) | 1.7 MiB | `native/darwin/x64` |
-| [sclient_1.5.1_darwin_arm64.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_darwin_arm64.tar.xz) | 1.5 MiB | `native/darwin/arm64` |
-| [sclient_1.5.1_freebsd_amd64v2.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_freebsd_amd64v2.tar.xz) | 1.7 MiB | `other` |
-| [sclient_1.5.1_freebsd_arm64.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_freebsd_arm64.tar.xz) | 1.4 MiB | `other` |
-| [sclient_1.5.1_freebsd_armv7.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_freebsd_armv7.tar.xz) | 1.5 MiB | `other` |
-| [sclient_1.5.1_js_wasm.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_js_wasm.tar.xz) | 1.8 MiB | `other` |
-| [sclient_1.5.1_linux_amd64.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_linux_amd64.tar.xz) | 1.7 MiB | `native/linux/x64` |
-| [sclient_1.5.1_linux_amd64v2.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_linux_amd64v2.tar.xz) | 1.7 MiB | `native/linux/x64` |
-| [sclient_1.5.1_linux_arm64.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_linux_arm64.tar.xz) | 1.4 MiB | `native/linux/arm64` |
-| [sclient_1.5.1_linux_armv7.tar.xz](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_linux_armv7.tar.xz) | 1.5 MiB | `native/linux/arm` |
-| [sclient_1.5.1_windows_amd64v2.zip](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_windows_amd64v2.zip) | 1.8 MiB | `native/win/x64` |
-| [sclient_1.5.1_windows_arm64.zip](https://github.com/therootcompany/sclient/releases/download/v1.5.1/sclient_1.5.1_windows_arm64.zip) | 1.7 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/therootcompany/sclient/releases/download/v1.6.0/checksums.txt) | 6.8 KiB | `other` |
+| [sclient_1.6.0_aix_ppc64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_aix_ppc64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_darwin_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64.tar.zst) | 2.1 MiB | `native/darwin/x64` |
+| [sclient_1.6.0_darwin_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64v2.tar.zst) | 2.1 MiB | `native/darwin/x64` |
+| [sclient_1.6.0_darwin_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64v3.tar.zst) | 2.1 MiB | `native/darwin/x64` |
+| [sclient_1.6.0_darwin_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64v4.tar.zst) | 2.1 MiB | `native/darwin/x64` |
+| [sclient_1.6.0_darwin_arm64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_arm64.tar.zst) | 1.9 MiB | `native/darwin/arm64` |
+| [sclient_1.6.0_dragonfly_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_dragonfly_amd64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_dragonfly_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_dragonfly_amd64v2.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_dragonfly_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_dragonfly_amd64v3.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_dragonfly_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_dragonfly_amd64v4.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_386.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_386.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_amd64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_amd64v2.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_amd64v3.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_amd64v4.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_arm64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_arm64.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_freebsd_armv6.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_armv6.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_freebsd_armv7.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_freebsd_armv7.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_illumos_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_illumos_amd64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_illumos_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_illumos_amd64v2.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_illumos_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_illumos_amd64v3.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_illumos_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_illumos_amd64v4.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_js_wasm.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_js_wasm.tar.zst) | 2.1 MiB | `other` |
+| [sclient_1.6.0_linux_386.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_386.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_linux_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64.tar.zst) | 2.0 MiB | `native/linux/x64` |
+| [sclient_1.6.0_linux_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64v2.tar.zst) | 2.0 MiB | `native/linux/x64` |
+| [sclient_1.6.0_linux_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64v3.tar.zst) | 2.0 MiB | `native/linux/x64` |
+| [sclient_1.6.0_linux_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64v4.tar.zst) | 2.0 MiB | `native/linux/x64` |
+| [sclient_1.6.0_linux_arm64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_arm64.tar.zst) | 1.8 MiB | `native/linux/arm64` |
+| [sclient_1.6.0_linux_armv6.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_armv6.tar.zst) | 2.0 MiB | `native/linux/arm` |
+| [sclient_1.6.0_linux_armv7.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_armv7.tar.zst) | 2.0 MiB | `native/linux/arm` |
+| [sclient_1.6.0_linux_loong64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_loong64.tar.zst) | 1.9 MiB | `other` |
+| [sclient_1.6.0_linux_mips64le_hardfloat.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_mips64le_hardfloat.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_linux_mips64_hardfloat.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_mips64_hardfloat.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_linux_mipsle_hardfloat.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_mipsle_hardfloat.tar.zst) | 1.9 MiB | `other` |
+| [sclient_1.6.0_linux_mips_hardfloat.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_mips_hardfloat.tar.zst) | 1.9 MiB | `other` |
+| [sclient_1.6.0_linux_ppc64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_ppc64.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_linux_ppc64le.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_ppc64le.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_linux_riscv64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_riscv64.tar.zst) | 1.9 MiB | `native/linux/riscv64` |
+| [sclient_1.6.0_linux_s390x.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_s390x.tar.zst) | 1.9 MiB | `other` |
+| [sclient_1.6.0_netbsd_386.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_386.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_netbsd_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_amd64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_netbsd_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_amd64v2.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_netbsd_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_amd64v3.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_netbsd_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_amd64v4.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_netbsd_arm64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_arm64.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_netbsd_armv6.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_armv6.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_netbsd_armv7.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_netbsd_armv7.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_386.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_386.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_amd64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_amd64v2.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_amd64v3.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_amd64v4.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_arm64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_arm64.tar.zst) | 1.8 MiB | `other` |
+| [sclient_1.6.0_openbsd_armv6.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_armv6.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_armv7.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_armv7.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_openbsd_riscv64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_openbsd_riscv64.tar.zst) | 1.9 MiB | `other` |
+| [sclient_1.6.0_solaris_amd64.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_solaris_amd64.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_solaris_amd64v2.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_solaris_amd64v2.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_solaris_amd64v3.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_solaris_amd64v3.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_solaris_amd64v4.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_solaris_amd64v4.tar.zst) | 2.0 MiB | `other` |
+| [sclient_1.6.0_wasip1_wasm.tar.zst](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_wasip1_wasm.tar.zst) | 2.1 MiB | `other` |
+| [sclient_1.6.0_windows_386.zip](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_386.zip) | 2.1 MiB | `native/win/x64` |
+| [sclient_1.6.0_windows_amd64.zip](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_amd64.zip) | 2.1 MiB | `native/win/x64` |
+| [sclient_1.6.0_windows_amd64v2.zip](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_amd64v2.zip) | 2.1 MiB | `native/win/x64` |
+| [sclient_1.6.0_windows_amd64v3.zip](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_amd64v3.zip) | 2.1 MiB | `native/win/x64` |
+| [sclient_1.6.0_windows_amd64v4.zip](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_amd64v4.zip) | 2.1 MiB | `native/win/x64` |
+| [sclient_1.6.0_windows_arm64.zip](https://github.com/therootcompany/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_arm64.zip) | 1.9 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -91,4 +147,4 @@ Install metadata for sclient lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:39:32Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:23:18Z._
