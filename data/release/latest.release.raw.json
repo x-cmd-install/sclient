@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6957,
       "digest": "sha256:145dca8a1c7f3befba4de511602b2af8b8a5420f7d9b563d475296a1cd68b897",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T19:50:35Z",
       "updated_at": "2026-11-28T19:50:35Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/checksums.txt"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 2134144,
       "digest": "sha256:b03bd324c790ad2d66af5f76bbeb848244beb65b8a48757111200432e7e6241b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:27Z",
       "updated_at": "2026-11-28T19:50:29Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64v4.tar.zst"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 2189655,
       "digest": "sha256:a7ebe9f3114edbe2c212a92c61ab5ebd5eaf6a68d7346b53ea1e33d5b46d6034",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:32Z",
       "updated_at": "2026-11-28T19:50:34Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_amd64v2.zip"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 1963241,
       "digest": "sha256:460a6bb93a8d4742676642a2ffe8fe8ef6a71ac6f1dbb049a71fb81defaa4cc5",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:32Z",
       "updated_at": "2026-11-28T19:50:32Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_windows_arm64.zip"
