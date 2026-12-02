@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6957,
       "digest": "sha256:145dca8a1c7f3befba4de511602b2af8b8a5420f7d9b563d475296a1cd68b897",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T19:50:35Z",
       "updated_at": "2026-11-28T19:50:35Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2192836,
       "digest": "sha256:f826851ee785bf6514f75e9475485958d5bd270101b910fe97928eefabc018f8",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:29Z",
       "updated_at": "2026-11-28T19:50:30Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64.tar.zst"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2190562,
       "digest": "sha256:119ae7bc4ca4f6cdd82eecfabcc82f59c4b6024920c2bc6037b7bcdba2f7f127",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:24Z",
       "updated_at": "2026-11-28T19:50:26Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64v2.tar.zst"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2238860,
       "digest": "sha256:2a24c1414d6f2c3fb171a8698acf54620892f08f81544ad0f419b766db307aac",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:18Z",
       "updated_at": "2026-11-28T19:50:20Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64v3.tar.zst"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2239224,
       "digest": "sha256:707f379dca4312b933353f8b3060fa665178d1727a626bdd2f293e7399b9e823",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-28T19:50:29Z",
       "updated_at": "2026-11-28T19:50:30Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_amd64v4.tar.zst"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2037569,
       "digest": "sha256:b8760837aa3c02282bd7463970d971b4ed2737502d6a86336e09d2fa5e652ff8",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T19:50:30Z",
       "updated_at": "2026-11-28T19:50:32Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_darwin_arm64.tar.zst"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 2134144,
       "digest": "sha256:b03bd324c790ad2d66af5f76bbeb848244beb65b8a48757111200432e7e6241b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T19:50:27Z",
       "updated_at": "2026-11-28T19:50:29Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64v4.tar.zst"
