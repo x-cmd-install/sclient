@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 2134144,
       "digest": "sha256:b03bd324c790ad2d66af5f76bbeb848244beb65b8a48757111200432e7e6241b",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-28T19:50:27Z",
       "updated_at": "2026-11-28T19:50:29Z",
       "browser_download_url": "https://github.com/paperos-labs/sclient/releases/download/v1.6.0/sclient_1.6.0_linux_amd64v4.tar.zst"
